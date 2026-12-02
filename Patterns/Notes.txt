@@ -1,0 +1,4 @@
+Left side is row
+right side is column
+Left side depends on outerloop
+right side depends on inner loop
